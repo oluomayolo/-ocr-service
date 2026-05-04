@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-multipart
+Pillow
+pytesseract
+pyzbar
+opencv-python
+pdf2image
